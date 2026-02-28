@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Room homepage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+
+  <!--------------Connecting styles-------------->
+ 
+    <link rel="stylesheet" href="assets/css/style-design.css" />
+    <link rel="stylesheet" href="assets/css/style-main.css" />
+
+
+</head>
+<body>
+
+  <div class="container">
+  <!-- HEADER -->
+  <header class="header">
+    <h1 class="header__title hidden"> Room</h1>
+
+    <nav class="header__nav">
+
+      <ul class="nav-menu text-preset-3-semibold " role="navigation"> 
+   
+    <li class="nav-menu__item">
+      <a class="nav-menu__link" href=" ">home</a>
+    </li>
+    <li class="nav-menu__item">
+      <a class="nav-menu__link" href="">shop</a>
+    </li>
+    <li class="nav-menu__item">
+      <a class="nav-menu__link" href="">about</a>
+    </li>
+    <li class="nav-menu__item">
+      <a class="nav-menu__link" href="">contact</a>
+    </li>
+    
+      </ul> 
+
+      
+     <button 
+      class="header-menu__toggle" 
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+    >
+      <img 
+      class="burger"
+        src="assets/images/icon-hamburger.svg" 
+        alt="" 
+        aria-hidden="true"
+      >
+     </button>
+
+     <a href="#" class="logo">
+      <img 
+      class="logo__img"
+      src="assets/images/logo.svg" 
+      alt="Loopstudios logo"
+                  >
+    </a>
+     
+     </nav>
+
+    <div class="hero">
+
+       <picture>
+
+    <!-- Desktop -->
+    <source 
+      srcset="assets/images/desktop-image-hero-1.jpg" 
+      media="(min-width: 1440px)"
+    >
+
+    <!-- Mobile -->
+     <img 
+      src="assets/images/mobile-image-hero-1.jpg"
+      alt="Room interior"
+      class="hero-img"
+      > 
+       </picture>  
+
+     
+
+      <div class="slider-controls">
+
+        <button class="btn-prev">
+          <img 
+        class="prev"
+        src="assets/images/icon-angle-left.svg" 
+        alt="Button previous" 
+        width="8.4"
+        height="16.8"
+             >
+        </button>
+
+
+        <button class="btn-next">
+          <img 
+           class="prev"
+           src="assets/images/icon-angle-right.svg" 
+           alt="Button previous" 
+           width="8.4"
+           height="16.8"
+             >
+        </button>
+
+      </div>
+
+    </div>
+    
+<!-- Мобильне меню -->
+<div class="mobile-menu hidden" role="dialog" aria-label="Mobile Menu">
+  
+    <div class="mobile-menu-top">
+       <button class="close-menu" aria-label="Close menu" type="button">
+      <img src="assets/images/icon-close.svg" alt="Close menu" />
+    </button>
+  </div>
+  <ul class="menu-mobile text-preset-3-semibold">
+    <li class="text-preset-3-semibold"><a class="menu__item" href="#">home</a></li>
+    <li class="text-preset-3-semibold"><a class="menu__item" href="#">shop</a></li>
+    <li class="text-preset-3-semibold"><a class="menu__item" href="#">about</a></li>
+    <li class="text-preset-3-semibold"><a class="menu__item" href="#">contact</a></li>
+  </ul>
+
+</div>
+  </header>
+
+  
+    <!-- DISCOVER SECTION -->
+
+    <section class="discover">
+      <h2 class="discover-title text-preset-2">
+        Discover innovative ways to decorate
+      </h2>
+
+      <p class="discover-text text-preset-3-medium">
+        We provide unmatched quality, comfort, and style for property owners 
+        across the country. Our experts combine form and function in bringing 
+        your vision to life. Create a room in your own style with our collection 
+        and make your property a reflection of you and what you love.
+      </p>
+
+      <a href="#" class="btn-shop text-preset-4">
+       SHOP NOW 
+         <img 
+      class="arrow__img"
+      src="assets/images/icon-arrow.svg" 
+      alt="SHOP NOW "
+                  >
+             </a>
+    </section>
+
+    <!-- IMAGE SECTION -->
+    <section class="image-block">
+      <img src="assets/images/image-about-dark.jpg" alt="Dark furniture">
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+      <h3 class="about-title text-preset-3-bold ">About our furniture</h3>
+
+      <p class="about-text text-preset-3-medium">
+        Our multifunctional collection blends design and function to suit your 
+        individual taste. Make each room unique, or pick a cohesive theme that 
+        best expresses your interests and what inspires you. Find the furniture 
+        pieces you need, from traditional to contemporary styles or anything in 
+        between. Product specialists are available to help you create your dream space.
+      </p>
+    </section>
+
+    <!-- BOTTOM IMAGE -->
+    <section class="image-light">
+      <img src="assets/images/image-about-light.jpg" alt="Light chair">
+    </section>
+
+  <!-- </main> -->
+  </div>
+
+  <div class="attribution">
+    <span>
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="link">
+      Frontend Mentor
+    </a>.
+  </span>
+
+  <span>
+    Coded by
+    <a href="#" class="link">Savranska Alla</a>.
+  </span>
+  </div>
+
+   <script src="assets/js/main.js" type="module"></script>
+
+  
+
+</body>
+</html>

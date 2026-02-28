@@ -1,0 +1,122 @@
+
+/* ===== CSS RESET / NORMALIZE ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  border: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  border: none;
+    font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: none;
+  height: auto;
+  
+}
+
+.hidden {
+    display: none;
+}
+
+:root {
+  /* === Colors === */
+  :root {
+  --grey-800: #444444;
+  --grey-500: #A0A0A0;
+  --grey-200: #D8D8D8;
+  --grey-100: #EFEFEF;
+  --grey-50:  #FAFAFA;
+}
+
+  /* === Text Colors === */
+    --text-muted:  var(--grey-500);
+  --texi-white: white;
+;
+
+  /* === Typography === */
+    font-family: "League Spartan", sans-serif;
+    font-weight: 600; /* SemiBold */
+    font-size: 16px;
+    line-height: 1; /* 100% */ 
+    color: black;
+}
+
+  /* Typography */
+
+
+/* Text Preset 1 */
+.text-preset-1 {
+
+  font-size: 48px;
+  line-height: 0.9; /* 90% */
+  letter-spacing: -2px;
+}
+
+/* Text Preset 2 */
+.text-preset-2 {
+  
+  font-size: 40px;
+  letter-spacing: -2px;
+}
+
+/* Text Preset 3 Bold */
+.text-preset-3-bold {
+  font-weight: 700; /* Bold */
+  line-height: 1.4; /* 140% */
+  letter-spacing: 7px;
+}
+
+/* Text Preset 3 SemiBold */
+.text-preset-3-semibold {
+ 
+  letter-spacing: -0.7px;
+}
+
+/* Text Preset 3 Medium */
+.text-preset-3-medium {
+  font-weight: 500; /* Medium */
+  line-height: 1.4; /* 140% */
+  letter-spacing: -0.5px;
+}
+
+/* Text Preset 4 */
+.text-preset-4 {
+    font-weight: 500; /* Medium */
+  font-size: 15px;
+  letter-spacing: 12.5px;
+}
